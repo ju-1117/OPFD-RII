@@ -1,0 +1,9 @@
+torch>=2.3
+transformers==4.35.2
+openprompt==1.0.1
+accelerate
+scikit-learn
+numpy
+tqdm
+sentencepiece
+protobuf

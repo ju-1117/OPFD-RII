@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# Outputs / checkpoints / logs
+pilot/ckpts/
+pilot/output/
+pilot/figures/
+api_runs/
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.log
+*.pid
+
+# Generated experiment artifacts
+pilot/results/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store

@@ -1,0 +1,7 @@
+torch>=2.3
+transformers>=4.38
+peft>=0.10
+accelerate
+scikit-learn
+sentencepiece
+protobuf

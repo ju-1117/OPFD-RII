@@ -1,0 +1,10 @@
+Third-party notices
+
+pilot/recommend_processor.py is adapted from OpenPrompt
+(https://github.com/thunlp/OpenPrompt), which is distributed under the
+Apache License 2.0. The class is included here to make the repository
+self-contained because the released OpenPrompt package does not contain a
+RecommendProcessor.
+
+Qwen2.5 model weights and BERT model weights are subject to their respective
+upstream licenses.
